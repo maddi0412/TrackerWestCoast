@@ -1,1 +1,121 @@
-[]
+[
+  {
+    "d": "2026-12-03",
+    "j": "CT",
+    "w": "Cromwell Planning and Zoning",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Cromwell, Connecticut commission approves six-month data center pause",
+    "b": "Cromwell's planning and zoning commission voted unanimously for a six-month pause, reversing a September decision. It follows a proposed 550,000-square-foot data center. A hearing on tighter size and siting limits continues Dec. 17.",
+    "s": [
+      [
+        "CT Mirror",
+        "https://ctmirror.org/2026/12/04/cromwell-enacts-six-month-moratorium-on-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "iw": "Pause stalls Connecticut's largest proposed data center.",
+    "pl": [
+      [
+        "Cromwell",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T20:40:44.403Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "TX",
+    "w": "Denton City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "cost"
+    ],
+    "t": "Denton council unanimously approves 90-day data center moratorium",
+    "b": "Denton's council paused new data center development for 90 days while officials strengthen local rules. Stated concerns include utility costs, environmental effects and grid reliability.",
+    "s": [
+      [
+        "CBS Texas",
+        "https://www.cbsnews.com/texas/news/denton-data-center-moratorium-12-2-2026/"
+      ]
+    ],
+    "im": -2,
+    "iw": "Blocks new approvals in Denton during the pause.",
+    "pl": [
+      [
+        "Denton",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T20:40:44.530Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "FL",
+    "w": "Orange County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Orange County, Florida approves 12-month pause on large data centers",
+    "b": "Commissioners voted with one dissent to pause county approvals for data centers of 20 megawatts or more for a year. Existing and government facilities are exempt. No applications above the threshold were pending.",
+    "s": [
+      [
+        "Orlando Weekly",
+        "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/"
+      ]
+    ],
+    "im": -2,
+    "iw": "Year-long pause on large projects, though none were pending.",
+    "pl": [
+      [
+        "Orange County, Florida",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T20:40:44.594Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "GA",
+    "w": "Bulloch County Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium"
+    ],
+    "t": "Bulloch County extends data center permit moratorium into July 2027",
+    "b": "Commissioners voted 3-0 to extend the unincorporated-county permit moratorium, due to expire Dec. 31, until July 1, 2027 or earlier if a zoning amendment takes effect.",
+    "s": [
+      [
+        "Statesboro Herald",
+        "https://www.statesboroherald.com/local/bulloch-commissioners-extend-data-center-moratorium-another-6-months/"
+      ]
+    ],
+    "im": -2,
+    "iw": "Extends a permit freeze for six more months.",
+    "pl": [
+      [
+        "Bulloch County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-04T20:40:44.668Z"
+  }
+]
