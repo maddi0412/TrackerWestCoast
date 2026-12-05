@@ -1,1 +1,123 @@
-[]
+[
+  {
+    "d": "2026-12-03",
+    "j": "CT",
+    "w": "Cromwell Planning and Zoning",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Cromwell commission passes six-month moratorium, stalling a proposed large data center",
+    "b": "After a hearing drawing over 500 residents, the commission voted unanimously for a six-month pause. It stalls a developer's plans for a facility that could become Connecticut's largest. No formal application had been filed.",
+    "s": [
+      [
+        "Connecticut Public",
+        "https://www.ctpublic.org/news/2026-12-04/data-center-moratorium-cromwell-ct"
+      ]
+    ],
+    "im": -2,
+    "iw": "Pause delays a planned 240-280 MW project near a school.",
+    "pl": [
+      [
+        "Cromwell",
+        "township"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:18:31.135Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "TX",
+    "w": "Denton City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "cost",
+      "siting"
+    ],
+    "t": "Denton unanimously approves a 90-day pause on new data centers",
+    "b": "The council voted without dissent to halt new data center approvals for 90 days while staff strengthen local rules. Stated concerns were utility costs, environmental effects and grid reliability.",
+    "s": [
+      [
+        "CBS Texas",
+        "https://www.cbsnews.com/texas/news/denton-data-center-moratorium-12-2-2026/"
+      ]
+    ],
+    "im": -2,
+    "iw": "Blocks new approvals in a North Texas market during the pause.",
+    "pl": [
+      [
+        "Denton",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:18:31.043Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "GA",
+    "w": "Bulloch County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "permitting"
+    ],
+    "t": "Bulloch County extends its data center moratorium another six months",
+    "b": "Commissioners voted 3-0 to keep barring data center permits in unincorporated areas, which would have lapsed Dec. 31. It now runs to July 1, 2027, unless ended sooner by a zoning amendment or other action.",
+    "s": [
+      [
+        "Statesboro Herald",
+        "https://www.statesboroherald.com/local/bulloch-commissioners-extend-data-center-moratorium-another-6-months/"
+      ]
+    ],
+    "im": -2,
+    "iw": "County-wide permit bar continues into mid-2027.",
+    "pl": [
+      [
+        "Bulloch County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:18:31.288Z"
+  },
+  {
+    "d": "2026-12-01",
+    "j": "FL",
+    "w": "Martin County commissioners",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Martin County commissioners direct staff to find ways to block a data center",
+    "b": "Commissioners voted unanimously to explore all options, including legal analysis, to deny an 84-acre project near a school. Staff had found the application sufficient before the one-year moratorium took effect, so it could be approved administratively.",
+    "s": [
+      [
+        "WPBF",
+        "https://www.wpbf.com/article/florida-martin-county-data-center-commission-vote-opposition/74580966"
+      ]
+    ],
+    "im": -1,
+    "iw": "Rising local opposition and legal risk for a specific project.",
+    "pl": [
+      [
+        "Martin County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-05T20:18:32.065Z"
+  }
+]
