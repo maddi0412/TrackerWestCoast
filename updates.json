@@ -1,1 +1,88 @@
-[]
+[
+  {
+    "d": "2026-12-09",
+    "j": "US",
+    "w": "Sen. Josh Hawley",
+    "lv": "federal",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "cost",
+      "disclosure",
+      "siting"
+    ],
+    "t": "Hawley introduces first Republican bill for federal AI data center pause",
+    "b": "The Missouri senator's bill would pause new AI data center construction and upgrades for a year unless conditions are met, including covering full utility costs, public incentive disclosure, local hearings and a ban on secrecy agreements.",
+    "s": [
+      [
+        "Office of Sen. Hawley",
+        "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+      ]
+    ],
+    "im": -2,
+    "iw": "Federal one-year pause with cost and disclosure conditions would stall new projects if enacted.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-12T05:43:48.257Z"
+  },
+  {
+    "d": "2026-12-09",
+    "j": "KS",
+    "w": "Leavenworth County Planning Commission",
+    "lv": "local",
+    "k": "action",
+    "st": "denied",
+    "ty": [
+      "siting"
+    ],
+    "t": "Leavenworth County planners reject rezoning for Project Bluestem data center",
+    "b": "The planning commission voted against Cloverleaf Infrastructure's rezoning request for a hyperscale data center near Tonganoxie. The county commission will take it up next, not before December 30.",
+    "s": [
+      [
+        "Lawrence Journal-World",
+        "https://www2.ljworld.com/news/general-news/2026/dec/11/proposed-data-center-near-tonganoxie-loses-a-key-vote-after-planners-reject-zoning-project-now-goes-to-county-commissioners/"
+      ]
+    ],
+    "im": -1,
+    "iw": "Negative recommendation weakens the project's odds before the final county vote.",
+    "pl": [
+      [
+        "Leavenworth County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:43:48.457Z"
+  },
+  {
+    "d": "2026-12-08",
+    "j": "AZ",
+    "w": "Pima County Board of Supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "siting",
+      "permitting"
+    ],
+    "t": "Pima County supervisors seek legal opinion on banning data centers",
+    "b": "Supervisors voted 5-0 to request a public legal opinion on whether state law allows a ban, and to continue the hearing on zoning rules that would end by-right development. A vote on the rules is set for December 15.",
+    "s": [
+      [
+        "AZ Luminaria",
+        "https://azluminaria.org/2026/12/09/pima-county-board-of-supervisors-explores-path-to-banning-data-centers/"
+      ]
+    ],
+    "im": -1,
+    "iw": "Ending by-right approval adds hearings and uncertainty for developers.",
+    "pl": [
+      [
+        "Pima County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-12T05:43:48.416Z"
+  }
+]
