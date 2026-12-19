@@ -1,1 +1,119 @@
-[]
+[
+  {
+    "d": "2026-12-18",
+    "j": "CA",
+    "w": "San Luis Obispo County supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "failed",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "San Luis Obispo County urgency data center moratorium falls one vote short",
+    "b": "A 45-day urgency moratorium failed 3-1 because it needed four-fifths support. Supervisors voted to reconsider it Jan. 5, when all five members are present. The county has no data center zoning definition.",
+    "s": [
+      [
+        "Yahoo News (San Luis Obispo coverage)",
+        "https://www.yahoo.com/news/us/articles/board-tried-temporarily-ban-ai-222038334.html"
+      ]
+    ],
+    "im": 0,
+    "iw": "Pause failed for now but returns in January.",
+    "pl": [
+      [
+        "San Luis Obispo County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:54:27.480Z"
+  },
+  {
+    "d": "2026-12-17",
+    "j": "NY",
+    "w": "Gov. Hochul",
+    "lv": "state",
+    "k": "politics",
+    "st": "statement",
+    "ty": [
+      "moratorium",
+      "tax",
+      "permitting"
+    ],
+    "t": "Hochul conditions signing data center bill on cutting its environmental review and tax breaks",
+    "b": "Ahead of a Dec. 23 deadline, Hochul seeks chapter amendments: a 50 MW threshold instead of 20 MW, tax breaks only for union-built projects, and no cheap NYPA power. Advocates urge her to sign unchanged.",
+    "s": [
+      [
+        "NYS Focus",
+        "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium"
+      ]
+    ],
+    "im": 0,
+    "iw": "Softer rules than the bill, but tax breaks narrowed.",
+    "pl": [],
+    "auto": true,
+    "added": "2026-12-19T16:54:28.432Z",
+    "linkCheck": "blocked-by-site"
+  },
+  {
+    "d": "2026-12-16",
+    "j": "WA",
+    "w": "Snohomish County Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "Snohomish County extends its data center moratorium by six months",
+    "b": "The council voted 5-0 to extend the pause as its prior moratorium neared expiry. The sponsor has asked staff to draft a permanent ban on hyperscale facilities of 20 MW or more in unincorporated areas.",
+    "s": [
+      [
+        "KOMO News",
+        "https://komonews.com/news/local/snohomish-county-council-votes-5-0-to-extend-data-center-moratorium-by-six-months-ai-artificial-intelligence-chatgpt-claude-ban-land-electricity-water-environmental-activists-development-economy"
+      ]
+    ],
+    "im": -2,
+    "iw": "Extended pause plus a planned permanent ban on large facilities.",
+    "pl": [
+      [
+        "Snohomish County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:54:27.343Z"
+  },
+  {
+    "d": "2026-12-15",
+    "j": "IL",
+    "w": "Champaign City Council",
+    "lv": "local",
+    "k": "action",
+    "st": "pause",
+    "ty": [
+      "moratorium",
+      "permitting"
+    ],
+    "t": "Champaign adopts a 12-month moratorium on large data centers",
+    "b": "The council unanimously suspended new permits for data center projects above 10 MW for a year. Staff will draft zoning changes after public engagement. The county's separate pause covers only unincorporated areas.",
+    "s": [
+      [
+        "IPM Newsroom",
+        "https://ipmnewsroom.org/champaign-city-council-approves-one-year-data-center-moratorium/"
+      ]
+    ],
+    "im": -2,
+    "iw": "Year-long permit freeze on projects above 10 MW.",
+    "pl": [
+      [
+        "Champaign",
+        "city"
+      ]
+    ],
+    "auto": true,
+    "added": "2026-12-19T16:54:27.675Z"
+  }
+]
