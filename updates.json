@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "d": "2027-01-05",
+    "j": "CA",
+    "w": "San Luis Obispo County Supervisors",
+    "lv": "local",
+    "k": "action",
+    "st": "pending",
+    "ty": [
+      "moratorium",
+      "siting"
+    ],
+    "t": "San Luis Obispo supervisors to revote on data center moratorium",
+    "b": "A 180-day urgency moratorium on large commercial data centers in unincorporated areas failed 3-1 on Dec. 18 because it needed four votes with one supervisor absent. The full board is expected to reconsider it January 5.",
+    "s": [
+      [
+        "County of San Luis Obispo",
+        "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-4-supervisor-jimmy-paulding/district-4-news/news-release-data-center-moratorium-postponed-until-january-5-following-failed-vote"
+      ]
+    ],
+    "im": -1,
+    "iw": "A pause would block new large projects for 180 days, though none are filed.",
+    "pl": [
+      [
+        "San Luis Obispo County",
+        "county"
+      ]
+    ],
+    "auto": true,
+    "added": "2027-01-01T19:44:04.576Z"
+  }
+]
